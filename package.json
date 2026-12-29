@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "src/main.ts",
   "devDependencies": {
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "typescript": "^7.0.2"
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2"
   },
   "description": "A static website for calculating theoretical transfer times and advanced TCP metrics based on file size and bandwidth",
   "scripts": {
